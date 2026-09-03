@@ -88,7 +88,7 @@ combo_t key_combos[COMBO_COUNT] = {
 uint16_t get_tapping_term(uint16_t keycode, keyrecord_t *record) {
     switch (keycode) {
         case LT(1, KC_SPACE):
-            return TAPPING_TERM -168;
+            return TAPPING_TERM -199;
         default:
             return TAPPING_TERM;
     }
