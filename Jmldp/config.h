@@ -12,7 +12,7 @@
 #define AUTO_SHIFT_TIMEOUT 160
 #define NO_AUTO_SHIFT_TAB
 #define HOLD_ON_OTHER_KEY_PRESS
-#define SERIAL_NUMBER "Jmldp/dPqKEZ"
+#define SERIAL_NUMBER "Jmldp/No7NJ4"
 #define LAYER_STATE_8BIT
 #define COMBO_COUNT 8
 
