@@ -165,6 +165,12 @@ bool rgb_matrix_indicators_user(void) {
 
 
 bool process_record_user(uint16_t keycode, keyrecord_t *record) {
+  if (!record->event.pressed 
+    && keycode == LT(1, KC_SPACE)
+    && !record->tap.interrupted) {
+    caps_word_off();
+  }
+  
   switch (keycode) {
   case QK_MODS ... QK_MODS_MAX:
     // Mouse and consumer keys (volume, media) with modifiers work inconsistently across operating systems,
