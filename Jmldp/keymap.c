@@ -16,8 +16,8 @@ enum custom_keycodes {
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   [0] = LAYOUT_moonlander(
     KC_ESCAPE,      KC_F13,         KC_F14,         KC_F15,         KC_F16,         KC_F17,         TO(2),                                          KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, LCTL(KC_S),     KC_PAGE_UP,     KC_PGDN,        KC_TRANSPARENT, 
-    KC_F18,         KC_Y,           KC_U,           KC_O,           KC_P,           KC_W,           KC_LBRC,                                        KC_RBRC,        KC_SCLN,        KC_V,           KC_M,           KC_Q,           KC_X,           KC_DELETE,      
-    KC_LEFT_SHIFT,  KC_I,           KC_E,           KC_A,           KC_C,           KC_G,           KC_LPRN,                                                                        KC_RPRN,        KC_F,           KC_D,           KC_T,           KC_R,           KC_N,           KC_ENTER,       
+    KC_F18,         KC_Y,           KC_O,           KC_U,           KC_P,           KC_W,           KC_LBRC,                                        KC_RBRC,        KC_SCLN,        KC_V,           KC_M,           KC_Q,           KC_X,           KC_DELETE,      
+    KC_LEFT_SHIFT,  KC_I,           KC_A,           KC_E,           KC_C,           KC_G,           KC_LPRN,                                                                        KC_RPRN,        KC_F,           KC_D,           KC_T,           KC_R,           KC_N,           KC_ENTER,       
     CW_TOGG,        KC_COMMA,       KC_DOT,         KC_QUOTE,       KC_Z,           KC_MINUS,                                       KC_H,           KC_J,           KC_K,           KC_L,           KC_B,           KC_SLASH,       
     KC_MEH,         KC_LEFT_GUI,    KC_TRANSPARENT, KC_ENTER,       KC_TAB,         KC_SPACE,                                                                                                       TG(4),          ST_MACRO_0,     KC_TRANSPARENT, KC_TRANSPARENT, KC_RIGHT_SHIFT, KC_RIGHT_CTRL,  
     KC_LEFT_CTRL,   KC_S,           KC_LEFT_ALT,                    MO(3),          LT(1, KC_SPACE),KC_BSPC
