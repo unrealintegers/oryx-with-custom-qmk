@@ -19,7 +19,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     KC_SCLN,        KC_Y,           KC_U,           KC_O,           KC_P,           KC_W,           KC_LBRC,                                        KC_RBRC,        KC_MINUS,       KC_V,           KC_M,           KC_Q,           KC_X,           KC_DELETE,      
     KC_LEFT_SHIFT,  KC_I,           KC_E,           KC_A,           KC_C,           KC_F,           KC_LPRN,                                                                        KC_RPRN,        QK_REP,         KC_D,           KC_T,           KC_R,           KC_N,           KC_ENTER,       
     CW_TOGG,        KC_COMMA,       KC_DOT,         KC_QUOTE,       KC_Z,           KC_G,                                       KC_H,           KC_J,           KC_K,           KC_L,           KC_B,           KC_SLASH,       
-    KC_MEH,         KC_LEFT_GUI,    KC_TRANSPARENT, KC_ENTER,       KC_TAB,         KC_SPACE,                                                                                                       TG(4),          ST_MACRO_0,     KC_TRANSPARENT, KC_TRANSPARENT, KC_RIGHT_SHIFT, KC_RIGHT_CTRL,  
+    KC_MEH,         KC_LEFT_GUI,    KC_TRANSPARENT, KC_ENTER,       KC_TAB,         KC_SPACE,                                                                                                       TG(4),          LALT(KC_LEFT),  RALT(KC_RIGHT), ST_MACRO_0,     KC_RIGHT_SHIFT, KC_RIGHT_CTRL,  
     KC_LEFT_CTRL,   KC_S,           KC_LEFT_ALT,                    MO(3),          LT(1, KC_SPACE),KC_BSPC
   ),
   [1] = LAYOUT_moonlander(
@@ -69,20 +69,20 @@ const uint16_t PROGMEM combo0[] = { KC_COMMA, KC_DOT, COMBO_END};
 const uint16_t PROGMEM combo1[] = { KC_QUOTE, KC_Z, COMBO_END};
 const uint16_t PROGMEM combo2[] = { KC_Z, KC_DOT, COMBO_END};
 const uint16_t PROGMEM combo3[] = { KC_D, KC_T, COMBO_END};
-const uint16_t PROGMEM combo4[] = { KC_C, KC_A, KC_E, COMBO_END};
-const uint16_t PROGMEM combo5[] = { KC_COMMA, KC_Z, COMBO_END};
-const uint16_t PROGMEM combo6[] = { KC_QUOTE, KC_COMMA, COMBO_END};
-const uint16_t PROGMEM combo7[] = { KC_QUOTE, KC_DOT, COMBO_END};
+const uint16_t PROGMEM combo4[] = { KC_COMMA, KC_Z, COMBO_END};
+const uint16_t PROGMEM combo5[] = { KC_QUOTE, KC_COMMA, COMBO_END};
+const uint16_t PROGMEM combo6[] = { KC_QUOTE, KC_DOT, COMBO_END};
+const uint16_t PROGMEM combo7[] = { KC_E, KC_A, KC_C, COMBO_END};
 
 combo_t key_combos[COMBO_COUNT] = {
     COMBO(combo0, KC_GRAVE),
     COMBO(combo1, KC_PLUS),
     COMBO(combo2, KC_EQUAL),
     COMBO(combo3, KC_ESCAPE),
-    COMBO(combo4, LCTL(KC_V)),
-    COMBO(combo5, KC_PIPE),
-    COMBO(combo6, KC_BSLS),
-    COMBO(combo7, KC_TILD),
+    COMBO(combo4, KC_PIPE),
+    COMBO(combo5, KC_BSLS),
+    COMBO(combo6, KC_TILD),
+    COMBO(combo7, LCTL(KC_V)),
 };
 
 uint16_t get_tapping_term(uint16_t keycode, keyrecord_t *record) {
